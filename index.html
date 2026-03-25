@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro Completo</title>
+</head>
+<body>
+
+    <header>
+        <h1>Formulário de Cadastro</h1>
+        <nav>
+            <a href="./index.html">Home</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Preencha seus dados abaixo:</h2>
+
+        <form action="#" method="post">
+            <label for="nome">Nome Completo:</label><br>
+            <input type="text" id="nome" name="nome" required>
+            <br><br>
+
+            <label for="email">E-mail:</label><br>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <label for="senha">Senha:</label><br>
+            <input type="password" id="senha" name="senha" required>
+            <br><br>
+
+            <label for="idade">Idade:</label><br>
+            <input type="number" id="idade" name="idade" min="0">
+            <br><br>
+
+            <label for="nascimento">Data de Nascimento:</label><br>
+            <input type="date" id="nascimento" name="nascimento">
+            <br><br>
+
+            <label for="estado">Estado Civil:</label><br>
+            <select id="estado" name="estado">
+                <option value="solteiro">Solteiro(a)</option>
+                <option value="casado">Casado(a)</option>
+                <option value="outro">Outro</option>
+            </select>
+            <br><br>
+
+            <label>Gênero:</label><br>
+            <input type="radio" id="masc" name="genero" value="m">
+            <label for="masc">Masculino</label>
+            <input type="radio" id="fem" name="genero" value="f">
+            <label for="fem">Feminino</label>
+            <br><br>
+
+            <label for="bio">Sobre você (biografia):</label><br>
+            <textarea id="bio" name="bio" rows="4" cols="30"></textarea>
+            <br><br>
+
+            <input type="checkbox" id="termos" name="termos" required>
+            <label for="termos">Aceito os termos e condições</label>
+            <br><br>
+
+            <button type="submit">Enviar Cadastro</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
